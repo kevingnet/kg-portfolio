@@ -158,6 +158,7 @@ def footer(prefix: str, extended: bool) -> str:
         <img src="{prefix}assets/images/stackoverflow.svg" alt="Stack Overflow">
       </a>
       <a href="mailto:{CONTACT_EMAIL}" title="Email">{CONTACT_EMAIL}</a>
+      <a href="https://kevingnet.github.io/kg-software-solutions/" target="_blank" rel="noopener" title="KG Software Solutions LLC">KG Software Solutions LLC</a>
     </div>
 {copy}
     {ANALYTICS}
